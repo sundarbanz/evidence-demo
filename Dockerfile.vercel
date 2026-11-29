@@ -1,2 +1,9 @@
 FROM evidencedev/serve:latest
+
+USER root
 COPY --chown=evidence:evidence . /project
+COPY --chown=evidence:evidence scripts/vercel-entrypoint.sh /vercel-entrypoint.sh
+RUN chmod +x /vercel-entrypoint.sh
+USER evidence
+
+ENTRYPOINT ["/vercel-entrypoint.sh"]

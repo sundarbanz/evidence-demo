@@ -3,9 +3,7 @@ FROM evidencedev/serve:latest
 USER root
 COPY --chown=evidence:evidence . /project
 COPY --chown=evidence:evidence scripts/vercel-entrypoint.sh /vercel-entrypoint.sh
-RUN chmod +x /vercel-entrypoint.sh \
- && # Ensure /project stays writable so we can rewrite connection.yaml at boot
-    chown -R evidence:evidence /project
+RUN chmod +x /vercel-entrypoint.sh && chown -R evidence:evidence /project
 USER evidence
 WORKDIR /project
 

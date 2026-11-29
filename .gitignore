@@ -1,5 +1,5 @@
 .evidence/
-connection.yaml
+.env
 duckdb156/
 duckdb156.zip
 *.duckdb

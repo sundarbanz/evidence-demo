@@ -1,4 +1,4 @@
-# Copy to connection.yaml (gitignored) and paste your MotherDuck token.
+# Copy values into .env (gitignored) or set as Vercel environment variables.
 type: motherduck
-token: your-motherduck-service-token
+token: ${MOTHERDUCK_TOKEN}
 database: ttc

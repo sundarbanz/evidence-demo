@@ -1,0 +1,4 @@
+# Secrets come from environment variables (local .env or Vercel env).
+type: motherduck
+token: ${MOTHERDUCK_TOKEN}
+database: ttc

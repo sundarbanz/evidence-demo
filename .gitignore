@@ -1,0 +1,6 @@
+.evidence/
+connection.yaml
+duckdb156/
+duckdb156.zip
+*.duckdb
+.DS_Store

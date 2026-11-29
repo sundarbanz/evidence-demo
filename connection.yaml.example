@@ -1,0 +1,4 @@
+# Copy to connection.yaml (gitignored) and paste your MotherDuck token.
+type: motherduck
+token: your-motherduck-service-token
+database: ttc

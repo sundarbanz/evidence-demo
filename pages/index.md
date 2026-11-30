@@ -51,8 +51,8 @@ In 2019, security incidents and people at track level caused 20% of minutes lost
 
 {% horizontal_bar_chart
     data="/queries/stations_2024"
-    x="station"
-    y="sum(minutes_lost)"
+    y="station"
+    x="minutes_lost"
     title="Stations with the most minutes lost, 2024"
 /%}
 
